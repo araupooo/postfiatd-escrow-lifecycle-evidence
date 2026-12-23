@@ -16,9 +16,6 @@ local-copy transcript; the genuine clean-clone check runs in CI,
 not in that transcript). CI: harness, upstream pin, manifest,
 tamper detection, clean clone; separate tamper-abort
 expected-failure workflow.
-`ci-evidence.md` at the repository root is a placeholder in this
-initial pack: it claims no run IDs or conclusions, and is
-completed with the archived CI run evidence (run IDs,
-conclusions, key step output, including a run at the final
-submitted commit) only after the CI runs complete on the
-published repository.
+`ci-evidence.md` at the repository root archives the completed
+CI run evidence: run IDs, conclusions, and the tamper-abort
+expected-failure result, including the final-commit run.
